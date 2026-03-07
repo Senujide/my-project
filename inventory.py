@@ -5,7 +5,11 @@ inventory = {
     "Biscuits Pack": 45
 }
 
-print("Current Inventory")
 
-for product, quantity in inventory.items():
-    print(product, quantity)
+#add product and quantity
+product = input("Enter new product name: ")
+quantity = int(input("Enter quantity: "))
+
+inventory[product] = quantity
+
+print(inventory)
