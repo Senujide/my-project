@@ -6,7 +6,6 @@ inventory = {
 }
 
 
-#add product and quantity
 product = input("Enter new product name: ")
 quantity = int(input("Enter quantity: "))
 
