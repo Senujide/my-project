@@ -19,8 +19,15 @@ def add_product():
 
 
 
-#Add a feature to deduct sold stocks from inventories
-product = input("Enter product sold: ")
-sold = int(input("Quantity sold: "))
-
-inventory[product] -= sold
+#Add a function to deduct sold stocks from inventories
+def record_sale():
+    product = input("Enter product sold: ")
+    if product in inventory:
+        sold = int(input("Enter quantity sold: "))
+        if sold <= inventory[product]:
+            inventory[product] -= sold
+            print("Sale recorded.")
+        else:
+            print("Not enough stock.")
+    else:
+        print("Product not found.")
