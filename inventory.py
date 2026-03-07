@@ -6,9 +6,13 @@ inventory = {
 }
 
 
-product = input("Enter new product name: ")
-quantity = int(input("Enter quantity: "))
-
-inventory[product] = quantity
-
-print(inventory)
+def add_product():
+    product = input("Enter product name: ")
+    quantity = int(input("Enter quantity: "))
+    
+    if product in inventory:
+        inventory[product] += quantity # Adds to current stock
+        print(f"Updated {product}. New total: {inventory[product]}")
+    else:
+        inventory[product] = quantity
+        print(f"Added new product: {product}")
