@@ -16,3 +16,11 @@ def add_product():
     else:
         inventory[product] = quantity
         print(f"Added new product: {product}")
+
+
+
+#Add a feature to deduct sold stocks from inventories
+product = input("Enter product sold: ")
+sold = int(input("Quantity sold: "))
+
+inventory[product] -= sold
