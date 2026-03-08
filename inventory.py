@@ -31,3 +31,13 @@ def record_sale():
             print("Not enough stock.")
     else:
         print("Product not found.")
+
+#remove product from inventory
+
+def delete_product():
+    product = input("Enter product name to remove: ")
+    if product in inventory:
+        del inventory[product]
+        print(f"Successfully removed {product} from the system.")
+    else:
+        print("Product not found.")
